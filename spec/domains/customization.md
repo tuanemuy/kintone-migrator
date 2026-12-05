@@ -223,7 +223,7 @@ const CustomizationConfigParser = {
 };
 ```
 
-- 入力はYAMLテキストではなく、アプリケーション層であらかじめパースされた `unknown` データを受け取る（YAMLパースはアプリケーション層の責務。CLAUDE.md 規約に準拠）
+- 入力はYAMLテキストではなく、アプリケーション層であらかじめパースされた `unknown` データを受け取る（YAMLパースはアプリケーション層の責務。AGENTS.md 規約に準拠）
 - 構造が不正な場合は `BusinessRuleError(CZ_INVALID_CONFIG_STRUCTURE)` をスローする
 - scopeが不正な値の場合は `BusinessRuleError(CZ_INVALID_SCOPE)` をスローする
 - リソースtypeが不正な場合は `BusinessRuleError(CZ_INVALID_RESOURCE_TYPE)` をスローする
@@ -246,7 +246,7 @@ const CustomizationConfigSerializer = {
 };
 ```
 
-- 戻り値はYAML文字列ではなくプレーンオブジェクト（YAML文字列化はアプリケーション層の責務。CLAUDE.md 規約に準拠）
+- 戻り値はYAML文字列ではなくプレーンオブジェクト（YAML文字列化はアプリケーション層の責務。AGENTS.md 規約に準拠）
 - `scope` が `undefined` の場合は出力に含めない
 - プラットフォーム（`desktop` / `mobile`）は `js` / `css` のいずれかにリソースがある場合のみ出力する。両方空の場合はキー自体を省略する
 - 各プラットフォーム内でも、空の `js` / `css` 配列はキーを省略する

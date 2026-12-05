@@ -120,7 +120,7 @@ export async function applyPulledMerge({
 }> {
   // resolveMerge throws a BusinessRuleError when the resolution does not cover
   // every conflict (programmer invariant); translate it to a ValidationError per
-  // the CLAUDE.md error policy (domain → application).
+  // the AGENTS.md error policy (domain → application).
   const merged = wrapBusinessRuleError(() =>
     resolveMerge(input.merge, input.resolution),
   );
