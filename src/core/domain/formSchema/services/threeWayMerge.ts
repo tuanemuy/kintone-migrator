@@ -287,7 +287,7 @@ function assertResolutionCovers(
   // These are programmer invariants (the CLI must produce a resolution that
   // covers every conflict). They are domain-rule violations, so throw a
   // BusinessRuleError that the application layer translates to a ValidationError
-  // via wrapBusinessRuleError (CLAUDE.md error policy).
+  // via wrapBusinessRuleError (AGENTS.md error policy).
   for (const conflict of merge.fieldConflicts) {
     if (!resolution.fields.has(conflict.key)) {
       throw new BusinessRuleError(
